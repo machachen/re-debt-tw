@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.~lock.*#
+.idea/
+.vscode/
+
+# never commit the raw filing corpus or scratch work
+*.pdf
+__pycache__/
+*.pyc
